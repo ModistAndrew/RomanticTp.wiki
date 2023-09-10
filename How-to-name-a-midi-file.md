@@ -9,8 +9,8 @@ As minecraft resource pack only supports a-z0-9/._- character in path of locatio
 * each string will be capitalized automatically according to general title capitalization rules
 * you may use subfolder to group midi files
 
-e.g. assets/romantictp/midi/teacon2023/east/akutagawa_ryuunosuke__1__s___2__kappa__2_____0___candid_friend--zun--piano.mid
-->Akutagawa Ryuunosuke's "kappa" ~ Candid Friend
-  Author: Zun
-  Group: teacon2023/east
+e.g. assets/romantictp/midi/teacon2023/east/akutagawa_ryuunosuke__1__s___2__kappa__2_____0___candid_friend--zun--piano.mid\n
+->Akutagawa Ryuunosuke's "kappa" ~ Candid Friend\n
+  Author: Zun\n
+  Group: teacon2023/east\n
   Section: Piano
