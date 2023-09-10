@@ -10,7 +10,7 @@ As minecraft resource pack only supports a-z0-9/._- character in path of locatio
 * you may use subfolder to group midi files
 
 e.g.
-> assets/romantictp/midi/teacon2023/east/akutagawa_ryuunosuke__1__s___2__kappa__2_____0___candid_friend--zun--piano.mid
+> midi/teacon2023/east/akutagawa_ryuunosuke__1__s___2__kappa__2_____0___candid_friend--zun--piano.mid
 
 ->
 
