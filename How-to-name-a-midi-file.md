@@ -8,7 +8,7 @@ As minecraft resource pack only supports a-z0-9/._- character in path of locatio
 * you may use subfolder to group midi files
 
 e.g.
-> midi/teacon2023/east/akutagawa_ryuunosuke-47-s_-42-kappa-42-_-176-_candid_friend--zun--piano.mid
+> midi/teacon2023/east/akutagawa_ryuunosuke-047-s_-042-kappa-042-_-176-_candid_friend--zun--piano.mid
 
 ->
 
